@@ -16,10 +16,10 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <title>IE Games | Mobile game studio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="preload" href="inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{color-scheme:light dark;--bg:light-dark(#F4F3EF,#111117);--ink:light-dark(#111117,#F4F3EF);--mute:light-dark(#5E5D64,#A8A7AE);--card:light-dark(#FFFFFF,#1C1C26);--line:light-dark(#DDDBD3,#2B2B37);--o:#FF5F1F;--night:#111117;--paper:#F4F3EF}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -85,7 +85,7 @@ img{max-width:100%;display:block}
 .games .head p{color:var(--mute);max-width:44ch}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3.2vw,44px) clamp(16px,2.4vw,32px)}
 .game{scroll-margin-top:24px}
-.game .cv{border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--card);box-shadow:0 1px 0 var(--line),0 22px 44px -30px #0008}
+.game .cv{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--card);box-shadow:0 1px 0 var(--line),0 22px 44px -30px #0008}
 .game .cv img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .game:hover .cv img{transform:scale(1.03)}
 .game .nm{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:18px}
@@ -99,7 +99,7 @@ img{max-width:100%;display:block}
   <div class="wrap">
     <div class="head">
       <h2 id="games-h">Our games</h2>
-      <p>Coming first to Google Play, then to the App Store.</p>
+      <p>Coming soon to Google Play, then to the App Store.</p>
     </div>
     <div class="grid" id="grid"></div>
   </div>
@@ -145,7 +145,10 @@ img{max-width:100%;display:block}
 .co{margin-top:clamp(26px,3vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .co h4{margin:0 0 6px;font-size:14px;font-weight:600;color:#9F9EA6}
 .co p{color:#E4E3DE;font-size:16px;line-height:1.6}
-.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(40px,6vw,80px);padding-top:22px;border-top:1px solid #ffffff1f;font-size:14px;color:#9F9EA6}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;margin-top:clamp(40px,6vw,80px);padding-top:22px;border-top:1px solid #ffffff1f;font-size:14px;color:#9F9EA6}
+.legal{display:flex;flex-wrap:wrap;gap:2px 22px}
+.legal a{display:inline-block;padding:6px 0;color:#C9C8C2;text-decoration:none}
+.legal a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.co{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -159,29 +162,29 @@ img{max-width:100%;display:block}
       <div>
         <a class="mail" href="mailto:info@iegames.co">info@iegames.co</a>
         <div class="co">
-          <div><h4>Company</h4><p>IE Games Yazılım A.Ş.<br>Gazikent Vergi Dairesi<br>Tax no. 4650495672</p></div>
+          <div><h4>Company</h4><p>IE Games Yazılım A.Ş.</p></div>
           <div><h4>Address</h4><p>Değirmiçem Mah. 16051 Nolu Sk.<br>Milenyum İş Merkezi No: 19<br>İç Kapı No: 37<br>27090 Şehitkamil, Gaziantep<br>Türkiye</p></div>
         </div>
       </div>
     </div>
-    <div class="base"><span>© 2026 IE Games Yazılım A.Ş.</span><span>iegames.co</span></div>
+    <div class="base"><span>© 2026 IE Games Yazılım A.Ş.</span><nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="kvkk.html" lang="tr">KVKK Aydınlatma Metni</a></nav></div>
   </div>
 </footer>
 
 <script>
 {
   const G = [
-    {id: 'carpet-wash', n: 'Carpet Wash', t: 'Puzzle', w: 900, h: 1125, d: 'Drag the washer across a foamy carpet while its mirrored twins copy every move. Wash off all the foam to reveal the picture.', a: 'Carpet Wash logo above a washed carpet with a panda picture, hanging from a clothesline under a blue sky'},
-    {id: 'booster-bots', n: 'Booster Bots', t: 'Puzzle', w: 900, h: 1125, d: 'Robots ride around an object built from colored cubes, each one blasting the cubes of its own color, layer by layer.', a: 'Booster Bots logo above a crowd of small robots in many colours'},
-    {id: 'linchpin', n: 'Linchpin', t: 'Puzzle', w: 900, h: 1125, d: 'Tap an arrow and it runs off the sheet along its line. Free three at once and they go by themselves, so the order of your taps is the puzzle.', a: 'Linchpin logo above white and coloured arrows pointing out from a central pin on a blue grid'},
-    {id: 'crate-line', n: 'Crate Line', t: 'Puzzle', w: 900, h: 1125, d: 'Drag parts from the conveyor belt into the floor bays. Fill a bay and it ships as a crate; ship them all to complete the order.', a: 'Crate Line logo above a conveyor belt and wooden crates on a dark warehouse floor'},
-    {id: 'splashbow', n: 'Splashbow', t: 'Archery', w: 900, h: 1125, d: 'Pull back the bow and burst every water balloon, on toy towers, hanging from beams or riding things that move, with only a few arrows.', a: 'Splashbow logo above water balloons on gift boxes in a sunny park, with a golden ring'},
-    {id: 'tumbleweed-trail', n: 'Tumbleweed Trail', t: 'Runner', w: 900, h: 1125, d: 'A tumbleweed in a straw hat runs a desert road with a goat at its heels. Swipe to change lanes, jump the fences and roll through crates.', a: 'Tumbleweed Trail logo above a tumbleweed in a straw hat and a goat on a desert road'}
+    {id: 'carpet-wash', n: 'Carpet Wash', t: 'Puzzle', w: 900, h: 1125, d: 'A soothing puzzle game about making old carpets look new.', a: 'Carpet Wash logo above a washed carpet with a panda picture, hanging from a clothesline under a blue sky'},
+    {id: 'booster-bots', n: 'Booster Bots', t: 'Puzzle', w: 900, h: 1125, d: 'A colourful puzzle game starring a crew of little robots.', a: 'Booster Bots logo above a crowd of small robots in many colours'},
+    {id: 'linchpin', n: 'Linchpin', t: 'Puzzle', w: 900, h: 1125, d: 'A clean, minimal puzzle game for quick sessions.', a: 'Linchpin logo above white and coloured arrows pointing out from a central pin on a blue grid'},
+    {id: 'crate-line', n: 'Crate Line', t: 'Puzzle', w: 900, h: 1125, d: 'A busy warehouse puzzle game.', a: 'Crate Line logo above a conveyor belt and wooden crates on a dark warehouse floor'},
+    {id: 'splashbow', n: 'Splashbow', t: 'Archery', w: 900, h: 1125, d: 'An archery game with water balloons and plenty of splash.', a: 'Splashbow logo above water balloons on gift boxes in a sunny park, with a golden ring'},
+    {id: 'tumbleweed-trail', n: 'Tumbleweed Trail', t: 'Runner', w: 900, h: 1125, d: 'A desert runner starring a tumbleweed in a straw hat.', a: 'Tumbleweed Trail logo above a tumbleweed in a straw hat and a goat on a desert road'}
   ];
   const $ = s => document.querySelector(s);
   $('#names').innerHTML = G.map(g => `<li><a href="#${g.id}" data-g="${g.id}">${g.n}<small>${g.t}</small></a></li>`).join('');
   $('#mosaic').innerHTML = G.map((g, i) => `<a href="#${g.id}" data-g="${g.id}" aria-label="${g.n}"><img src="${g.id}.webp" width="${g.w}" height="${g.h}" alt="${g.a}" ${i > 2 ? 'loading="lazy"' : ''}></a>`).join('');
-  $('#grid').innerHTML = G.map(g => `<article class="game" id="${g.id}"><div class="cv"><img src="${g.id}.webp" width="${g.w}" height="${g.h}" alt="${g.a}" loading="lazy"></div><div class="nm"><h3>${g.n}</h3><span class="tag">${g.t}</span></div><p>${g.d}</p></article>`).join('');
+  $('#grid').innerHTML = G.map(g => `<article class="game" id="${g.id}"><div class="cv"><img src="${g.id}.webp" width="${g.w}" height="${g.h}" alt="${g.a}" loading="lazy"></div><div class="nm"><h3>${g.n}</h3><span class="tag">${g.t} · Coming soon</span></div><p>${g.d}</p></article>`).join('');
   const mark = (id, on) => document.querySelectorAll(`[data-g="${id}"]`).forEach(e => e.classList.toggle('on', on));
   document.querySelectorAll('#names a, #mosaic a').forEach(a => {
     a.addEventListener('mouseenter', () => mark(a.dataset.g, true));

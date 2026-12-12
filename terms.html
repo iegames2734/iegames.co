@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service | IE Games</title>
+<meta name="description" content="The terms for playing IE Games mobile games and using iegames.co: your licence, coins and purchases, ads, rules of play and disputes.">
+<link rel="canonical" href="https://iegames.co/terms.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:light-dark(#F4F3EF,#111117);--ink:light-dark(#111117,#F4F3EF);--mute:light-dark(#5E5D64,#A8A7AE);--card:light-dark(#FFFFFF,#1C1C26);--line:light-dark(#DDDBD3,#2B2B37);--o:#FF5F1F;--ot:light-dark(#B23A06,#FF8A57);--night:#111117;--paper:#F4F3EF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;font-weight:750;letter-spacing:-.025em;line-height:1.1}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.top{background:var(--night);color:var(--paper)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(14px,1.8vw,22px) clamp(16px,2.2vw,30px)}
+.logo{display:flex;align-items:center;min-height:44px;color:var(--paper);text-decoration:none}
+.logo svg{height:clamp(32px,3.2vw,44px);width:auto;display:block}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:550;color:#D9D8D3}
+.nav a:hover{color:#fff;background:#ffffff14}
+.grid{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,46rem);gap:clamp(32px,6vw,96px);justify-content:center;align-items:start}
+.toc{position:sticky;top:28px;font-size:14px;line-height:1.4}
+.toc p{font-weight:650;color:var(--mute);margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.toc a{display:block;padding:7px 0 7px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--mute);text-decoration:none}
+.toc a:hover{color:var(--ink);border-left-color:var(--o)}
+.doc .kicker{font-size:15px;font-weight:650;color:var(--ot);margin:0 0 14px}
+.doc h1{font-size:clamp(38px,5vw,58px);font-weight:780;letter-spacing:-.035em;line-height:1.02}
+.doc .updated{margin:16px 0 0;color:var(--mute);font-size:15px}
+.doc .lead{margin:30px 0 0;font-size:clamp(19px,1.7vw,21px);line-height:1.55;letter-spacing:-.005em}
+.doc .note{margin:12px 0 0;color:var(--mute);font-size:15px}
+.short{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,28px) 10px}
+.doc .short-h{font-weight:700;margin:0 0 12px}
+.tocm{display:none;margin-top:24px;border:1px solid var(--line);border-radius:14px;padding:0 18px;background:var(--card)}
+.tocm summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:650}
+.tocm ol{margin:0 0 14px;padding-left:20px;font-size:15px;line-height:1.5}
+.tocm li{padding:4px 0}
+.tocm a{text-decoration:none}
+.doc h2{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.02em;line-height:1.15;margin:clamp(44px,5vw,60px) 0 14px;scroll-margin-top:24px}
+.doc h3{font-size:19px;font-weight:700;letter-spacing:-.01em;margin:28px 0 10px}
+.doc p{margin:0 0 14px}
+.doc ul{margin:0 0 16px;padding:0;list-style:none}
+.doc li{position:relative;padding-left:24px;margin-bottom:10px}
+.doc ul li::before{content:"";position:absolute;left:3px;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--o)}
+.doc a{text-decoration-color:var(--o);text-decoration-thickness:2px;text-underline-offset:3px}
+.doc a:hover{color:var(--ot)}
+.doc table{width:100%;border-collapse:collapse;margin:6px 0 20px;font-size:15.5px;line-height:1.5}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
+.doc th{font-size:14px;font-weight:650;color:var(--mute);border-bottom-color:var(--ink)}
+.doc td:first-child{font-weight:550}
+.foot{background:var(--night);color:var(--paper);padding-block:clamp(40px,5vw,64px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));gap:28px}
+.fgrid .logo svg{height:36px}
+.fgrid h4{margin:0 0 8px;font-size:14px;font-weight:600;color:#9F9EA6}
+.fgrid p{color:#E4E3DE;font-size:15px;line-height:1.6}
+.fgrid a{color:#E4E3DE;text-decoration:none}
+.fgrid p a{display:inline-block;padding:3px 0}
+.fgrid p a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.fgrid a[aria-current]{color:var(--o)}
+.base{margin-top:clamp(32px,5vw,56px);padding-top:20px;border-top:1px solid #ffffff1f;font-size:14px;color:#9F9EA6}
+@media (max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}.toc{display:none}.tocm{display:block}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.doc table,.doc tbody,.doc tr,.doc td{display:block}.doc thead{display:none}.doc tr{padding:12px 0;border-bottom:1px solid var(--line)}.doc td{border:0;padding:3px 0}.doc td::before{content:attr(data-h);display:block;font-size:13px;font-weight:650;color:var(--mute)}}
+@media (max-width:520px){.bar{padding:12px 10px 12px 14px}.nav a{padding:0 9px;font-size:14px}.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top" lang="en">
+  <div class="bar">
+    <a class="logo" href="./" aria-label="IE Games, home"><svg viewBox="-2 -2 369 114" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IE Games"><g><g><polygon points="26,0 26,100 36,109 36,9" fill="#FF5F1F"/><polygon points="26,100 0,100 10,109 36,109" fill="#B93A06"/><polygon points="115,0 115,23.5 125,32.5 125,9" fill="#FF5F1F"/><polygon points="115,23.5 67,23.5 77,32.5 125,32.5" fill="#B93A06"/><polygon points="67,23.5 67,38.25 77,47.25 77,32.5" fill="#FF5F1F"/><polygon points="107,38.25 107,61.75 117,70.75 117,47.25" fill="#FF5F1F"/><polygon points="107,61.75 67,61.75 77,70.75 117,70.75" fill="#B93A06"/><polygon points="67,61.75 67,76.5 77,85.5 77,70.75" fill="#FF5F1F"/><polygon points="115,76.5 115,100 125,109 125,85.5" fill="#FF5F1F"/><polygon points="115,100 41,100 51,109 125,109" fill="#B93A06"/><polygon points="0,0 26,0 26,100 0,100" fill="#F4F3EF"/><polygon points="41,0 115,0 115,23.5 67,23.5 67,38.25 107,38.25 107,61.75 67,61.75 67,76.5 115,76.5 115,100 41,100" fill="#F4F3EF"/></g></g><path transform="translate(151.56 67) scale(0.02282 -0.02282)" d="M772 -24C1158 -24 1432 232 1432 602V792H806V558H1131C1128 373 985 248 780 248C526 248 373 438 373 744C373 1051 525 1242 776 1242C954 1242 1077 1143 1110 991H1422C1384 1303 1109 1514 767 1514C365 1514 63 1220 63 744C63 284 350 -24 772 -24Z" fill="#F4F3EF"/><path transform="translate(195.01 67) scale(0.02282 -0.02282)" d="M9 0H341L449 325H1006L1110 0H1451L928 1490H532ZM532 571 583 725C631 877 677 1029 731 1214C784 1029 830 877 876 725L926 571Z" fill="#F4F3EF"/><path transform="translate(238.87 67) scale(0.02282 -0.02282)" d="M111 0H413V708C413 807 408 974 404 1132C455 965 505 800 536 708L791 0H1041L1293 708C1325 803 1377 979 1428 1153C1424 989 1418 812 1418 708V0H1719V1490H1270L1027 796C1000 708 953 551 917 423C881 551 834 708 806 796L560 1490H111Z" fill="#F4F3EF"/><path transform="translate(291.18 67) scale(0.02282 -0.02282)" d="M111 0H1180V264H419V624H1123V881H419V1226H1180V1490H111Z" fill="#F4F3EF"/><path transform="translate(330.11 67) scale(0.02282 -0.02282)" d="M675 -24C1042 -24 1266 153 1266 440C1266 664 1125 795 807 862L664 893C481 933 407 984 407 1076C407 1185 514 1261 666 1261C826 1261 931 1174 942 1033H1230C1221 1333 1008 1514 665 1514C326 1514 99 1332 99 1061C99 848 242 711 537 647L694 613C883 572 961 516 961 420C961 304 848 229 677 229C486 229 371 325 367 489H70C70 165 293 -24 675 -24Z" fill="#F4F3EF"/></svg></a>
+    <nav class="nav" aria-label="Sections"><a href="./#games">Games</a><a href="./#about">About</a><a href="./#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap grid">
+    <aside class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#about">About these terms</a></li><li><a href="#eligibility">Who can play</a></li><li><a href="#licence">Your licence to play</a></li><li><a href="#items">Coins, items and purchases</a></li><li><a href="#ads">Ads</a></li><li><a href="#rules">Rules of play</a></li><li><a href="#feedback">Feedback</a></li><li><a href="#updates">Updates and changes to the Games</a></li><li><a href="#third">Other companies' services</a></li><li><a href="#warranty">No warranties</a></li><li><a href="#liability">Limitation of liability</a></li><li><a href="#ending">Ending these Terms</a></li><li><a href="#changes">Changes to these Terms</a></li><li><a href="#law">Governing law and disputes</a></li><li><a href="#apple">If you downloaded a Game from the App Store</a></li><li><a href="#contact">Contact</a></li></ol></aside>
+    <article class="doc">
+      <p class="kicker">Legal</p>
+      <h1>Terms of Service</h1>
+      <p class="updated">Last updated: 12 December 2026</p>
+<p class="lead">These terms set the rules for playing our games and using our website. Please read them carefully.</p>
+<details class="tocm"><summary>Contents</summary><ol><li><a href="#about">About these terms</a></li><li><a href="#eligibility">Who can play</a></li><li><a href="#licence">Your licence to play</a></li><li><a href="#items">Coins, items and purchases</a></li><li><a href="#ads">Ads</a></li><li><a href="#rules">Rules of play</a></li><li><a href="#feedback">Feedback</a></li><li><a href="#updates">Updates and changes to the Games</a></li><li><a href="#third">Other companies' services</a></li><li><a href="#warranty">No warranties</a></li><li><a href="#liability">Limitation of liability</a></li><li><a href="#ending">Ending these Terms</a></li><li><a href="#changes">Changes to these Terms</a></li><li><a href="#law">Governing law and disputes</a></li><li><a href="#apple">If you downloaded a Game from the App Store</a></li><li><a href="#contact">Contact</a></li></ol></details>
+
+<h2 id="about">About these terms</h2>
+<p>These Terms of Service ("Terms") are an agreement between you and IE Games Yazılım A.Ş. ("IE Games", "we", "us"), Değirmiçem Mah. 16051 Nolu Sk., Milenyum İş Merkezi No: 19, İç Kapı No: 37, 27090 Şehitkamil, Gaziantep, Türkiye. They cover every game we publish (the "Games") and our website, iegames.co (together, the "Services"). By downloading or playing a Game, you accept these Terms. If you don't accept them, please don't use the Services.</p>
+<p>The terms of the store you download a Game from, Google Play or the App Store, also apply. Our <a href="privacy.html">Privacy Policy</a> explains how we handle personal data.</p>
+
+<h2 id="eligibility">Who can play</h2>
+<p>You must be old enough to accept these Terms where you live. If you're under 18, or under the age of majority where you live, a parent or guardian must accept these Terms for you and is responsible for your purchases. Our Games are not directed at children under 13.</p>
+
+<h2 id="licence">Your licence to play</h2>
+<p>We give you a personal, limited, non-exclusive, non-transferable and revocable licence to download and play the Games on devices you own or control, for your own non-commercial entertainment, as these Terms and the store's rules allow.</p>
+<p>The Games and everything in them, including their code, art, characters, levels, music, text, names and logos, belong to IE Games or its licensors. These Terms give you no rights in them beyond this licence. "IE Games" and the names and logos of our Games are our trademarks.</p>
+
+<h2 id="items">Coins, items and purchases</h2>
+<p>The Games may include virtual items such as coins, boosters, lives, hints or an ad-free option ("Virtual Items"), which you can earn by playing or buy.</p>
+<ul>
+<li>Virtual Items are licensed to you for use in the Game, not sold. They have no value in real money and can't be exchanged for cash, sold, traded or transferred, except where the Game itself allows it.</li>
+<li>Purchases are made through Google Play or the App Store under their payment terms. The store handles payment, billing and refunds.</li>
+<li>Purchases are final, except where the law or the store's policies give you a right to a refund or another remedy. To ask for a refund, contact the store you bought from.</li>
+<li>If something you bought doesn't arrive, email <a href="mailto:info@iegames.co">info@iegames.co</a> and we'll help.</li>
+<li>If a Game sells random items, it shows the odds before you buy.</li>
+<li>We may change Virtual Items, their prices and how they work, for example to balance a Game. We won't take away items you paid for without a valid reason, and this doesn't affect any right to a refund the law gives you.</li>
+<li>If you delete a Game or change devices, your progress and Virtual Items may be lost, unless the Game lets you save or restore them.</li>
+</ul>
+
+<h2 id="ads">Ads</h2>
+<p>The Games may show ads, including rewarded videos you can choose to watch for an in-game reward. The reward is given when the ad finishes, and ads aren't always available. Ads come from other companies, and we're not responsible for their content or for the products and websites they promote. Our <a href="privacy.html#ads">Privacy Policy</a> explains your ad choices.</p>
+
+<h2 id="rules">Rules of play</h2>
+<p>When you use the Services, you agree not to:</p>
+<ul>
+<li>cheat, or use bots, hacks, mods or other unauthorised software;</li>
+<li>exploit bugs instead of reporting them to us;</li>
+<li>copy, modify, decompile or reverse engineer the Games, except where the law allows it;</li>
+<li>interfere with or disrupt the Games, our servers or other players;</li>
+<li>use the Games for any commercial purpose, or in a way that breaks the law or anyone's rights;</li>
+<li>choose player names or send content that is offensive, misleading or infringing, where a Game lets you.</li>
+</ul>
+<p>If you break these rules, we may take proportionate action, such as removing items gained by cheating or suspending your access.</p>
+
+<h2 id="feedback">Feedback</h2>
+<p>If you send us ideas or suggestions, we may use them freely, without paying you or owing you anything.</p>
+
+<h2 id="updates">Updates and changes to the Games</h2>
+<p>We update the Games to add content and fix problems, and you may need some updates to keep playing. We may change or remove features, or stop offering a Game. If we close a Game, we'll give reasonable notice in the Game or on our website. Virtual Items in a closed Game will be lost, except where the law gives you a right to a refund.</p>
+
+<h2 id="third">Other companies' services</h2>
+<p>The Games may let you use services from other companies, such as Apple Game Center or Google Play Games. Those services have their own terms and privacy policies, and we're not responsible for them.</p>
+
+<h2 id="warranty">No warranties</h2>
+<p>We work hard to make the Games fun and reliable, but we provide the Services "as is" and "as available". To the extent the law allows, we don't promise that they will be uninterrupted, free of errors or suitable for a particular purpose. Nothing in these Terms limits your rights as a consumer under the law.</p>
+
+<h2 id="liability">Limitation of liability</h2>
+<p>To the extent the law allows, we're not liable for indirect or consequential loss, lost profits or lost data, and our total liability to you is limited to what you paid for the Game and Virtual Items in the 12 months before your claim. Nothing in these Terms limits liability that the law doesn't allow us to limit, such as liability for intent or gross negligence, or for death or personal injury caused by negligence.</p>
+
+<h2 id="ending">Ending these Terms</h2>
+<p>You can stop using the Services at any time by deleting the Games. We may suspend or end your access if you seriously or repeatedly break these Terms, or if the law requires us to. Parts of these Terms that by their nature should continue, such as those on ownership, liability and disputes, continue after they end.</p>
+
+<h2 id="changes">Changes to these Terms</h2>
+<p>We may change these Terms. We'll change the date at the top, and for important changes we'll tell you in the Games or on this website before they take effect. If you keep playing after the changes take effect, you accept them. If you don't agree, stop using the Services.</p>
+
+<h2 id="law">Governing law and disputes</h2>
+<p>If you have a problem, please contact us first at <a href="mailto:info@iegames.co">info@iegames.co</a>. Most issues can be solved quickly.</p>
+<p>These Terms are governed by the laws of the Republic of Türkiye, and the courts and enforcement offices of Gaziantep, Türkiye, have jurisdiction over disputes. If you're a consumer, you also keep the protection of the mandatory laws of the country where you live, and you can bring a claim in the courts, or in Türkiye the consumer arbitration committees, that those laws allow.</p>
+
+<h2 id="apple">If you downloaded a Game from the App Store</h2>
+<ul>
+<li>These Terms are between you and IE Games, not Apple. IE Games, not Apple, is responsible for the Game and its content.</li>
+<li>Apple has no obligation to provide any maintenance or support for the Game.</li>
+<li>If the Game fails to meet a warranty that applies to it, you can tell Apple, and Apple will refund the price you paid for the Game, if any. To the extent the law allows, Apple has no other warranty obligation for the Game.</li>
+<li>Apple is not responsible for handling any claims about the Game or your use of it, including product liability claims, claims that the Game doesn't meet legal or regulatory requirements, and claims under consumer protection or similar laws.</li>
+<li>If anyone claims that the Game or your use of it infringes their intellectual property rights, IE Games, not Apple, is responsible for dealing with that claim.</li>
+<li>You confirm that you aren't in a country subject to a US Government embargo or designated by the US Government as a "terrorist supporting" country, and that you aren't on any US Government list of prohibited or restricted parties.</li>
+<li>Apple and its subsidiaries are third-party beneficiaries of these Terms, and once you accept them, Apple can enforce them against you.</li>
+</ul>
+
+<h2 id="contact">Contact</h2>
+<p>IE Games Yazılım A.Ş.<br>Değirmiçem Mah. 16051 Nolu Sk., Milenyum İş Merkezi No: 19, İç Kapı No: 37<br>27090 Şehitkamil, Gaziantep, Türkiye<br><a href="mailto:info@iegames.co">info@iegames.co</a></p>
+
+    </article>
+  </div>
+</main>
+<footer class="foot band" lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="./" aria-label="IE Games, home"><svg viewBox="-2 -2 369 114" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IE Games"><g><g><polygon points="26,0 26,100 36,109 36,9" fill="#FF5F1F"/><polygon points="26,100 0,100 10,109 36,109" fill="#B93A06"/><polygon points="115,0 115,23.5 125,32.5 125,9" fill="#FF5F1F"/><polygon points="115,23.5 67,23.5 77,32.5 125,32.5" fill="#B93A06"/><polygon points="67,23.5 67,38.25 77,47.25 77,32.5" fill="#FF5F1F"/><polygon points="107,38.25 107,61.75 117,70.75 117,47.25" fill="#FF5F1F"/><polygon points="107,61.75 67,61.75 77,70.75 117,70.75" fill="#B93A06"/><polygon points="67,61.75 67,76.5 77,85.5 77,70.75" fill="#FF5F1F"/><polygon points="115,76.5 115,100 125,109 125,85.5" fill="#FF5F1F"/><polygon points="115,100 41,100 51,109 125,109" fill="#B93A06"/><polygon points="0,0 26,0 26,100 0,100" fill="#F4F3EF"/><polygon points="41,0 115,0 115,23.5 67,23.5 67,38.25 107,38.25 107,61.75 67,61.75 67,76.5 115,76.5 115,100 41,100" fill="#F4F3EF"/></g></g><path transform="translate(151.56 67) scale(0.02282 -0.02282)" d="M772 -24C1158 -24 1432 232 1432 602V792H806V558H1131C1128 373 985 248 780 248C526 248 373 438 373 744C373 1051 525 1242 776 1242C954 1242 1077 1143 1110 991H1422C1384 1303 1109 1514 767 1514C365 1514 63 1220 63 744C63 284 350 -24 772 -24Z" fill="#F4F3EF"/><path transform="translate(195.01 67) scale(0.02282 -0.02282)" d="M9 0H341L449 325H1006L1110 0H1451L928 1490H532ZM532 571 583 725C631 877 677 1029 731 1214C784 1029 830 877 876 725L926 571Z" fill="#F4F3EF"/><path transform="translate(238.87 67) scale(0.02282 -0.02282)" d="M111 0H413V708C413 807 408 974 404 1132C455 965 505 800 536 708L791 0H1041L1293 708C1325 803 1377 979 1428 1153C1424 989 1418 812 1418 708V0H1719V1490H1270L1027 796C1000 708 953 551 917 423C881 551 834 708 806 796L560 1490H111Z" fill="#F4F3EF"/><path transform="translate(291.18 67) scale(0.02282 -0.02282)" d="M111 0H1180V264H419V624H1123V881H419V1226H1180V1490H111Z" fill="#F4F3EF"/><path transform="translate(330.11 67) scale(0.02282 -0.02282)" d="M675 -24C1042 -24 1266 153 1266 440C1266 664 1125 795 807 862L664 893C481 933 407 984 407 1076C407 1185 514 1261 666 1261C826 1261 931 1174 942 1033H1230C1221 1333 1008 1514 665 1514C326 1514 99 1332 99 1061C99 848 242 711 537 647L694 613C883 572 961 516 961 420C961 304 848 229 677 229C486 229 371 325 367 489H70C70 165 293 -24 675 -24Z" fill="#F4F3EF"/></svg></a></div>
+      <div><h4>Company</h4><p>IE Games Yazılım A.Ş.<br>Değirmiçem Mah. 16051 Nolu Sk.<br>Milenyum İş Merkezi No: 19<br>İç Kapı No: 37<br>27090 Şehitkamil, Gaziantep<br>Türkiye</p></div>
+      <div><h4>Contact</h4><p><a href="mailto:info@iegames.co">info@iegames.co</a></p></div>
+      <div><h4>Legal</h4><p><a href="privacy.html">Privacy Policy</a><br><a href="terms.html" aria-current="page">Terms of Service</a><br><a href="kvkk.html" lang="tr">KVKK Aydınlatma Metni</a></p></div>
+    </div>
+    <div class="base">© 2026 IE Games Yazılım A.Ş.</div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | IE Games</title>
+<meta name="description" content="How IE Games handles personal data in its mobile games and on iegames.co: what we collect, why, who we share it with, and your rights and choices.">
+<link rel="canonical" href="https://iegames.co/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:light-dark(#F4F3EF,#111117);--ink:light-dark(#111117,#F4F3EF);--mute:light-dark(#5E5D64,#A8A7AE);--card:light-dark(#FFFFFF,#1C1C26);--line:light-dark(#DDDBD3,#2B2B37);--o:#FF5F1F;--ot:light-dark(#B23A06,#FF8A57);--night:#111117;--paper:#F4F3EF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;font-weight:750;letter-spacing:-.025em;line-height:1.1}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.top{background:var(--night);color:var(--paper)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(14px,1.8vw,22px) clamp(16px,2.2vw,30px)}
+.logo{display:flex;align-items:center;min-height:44px;color:var(--paper);text-decoration:none}
+.logo svg{height:clamp(32px,3.2vw,44px);width:auto;display:block}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:550;color:#D9D8D3}
+.nav a:hover{color:#fff;background:#ffffff14}
+.grid{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,46rem);gap:clamp(32px,6vw,96px);justify-content:center;align-items:start}
+.toc{position:sticky;top:28px;font-size:14px;line-height:1.4}
+.toc p{font-weight:650;color:var(--mute);margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.toc a{display:block;padding:7px 0 7px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--mute);text-decoration:none}
+.toc a:hover{color:var(--ink);border-left-color:var(--o)}
+.doc .kicker{font-size:15px;font-weight:650;color:var(--ot);margin:0 0 14px}
+.doc h1{font-size:clamp(38px,5vw,58px);font-weight:780;letter-spacing:-.035em;line-height:1.02}
+.doc .updated{margin:16px 0 0;color:var(--mute);font-size:15px}
+.doc .lead{margin:30px 0 0;font-size:clamp(19px,1.7vw,21px);line-height:1.55;letter-spacing:-.005em}
+.doc .note{margin:12px 0 0;color:var(--mute);font-size:15px}
+.short{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,28px) 10px}
+.doc .short-h{font-weight:700;margin:0 0 12px}
+.tocm{display:none;margin-top:24px;border:1px solid var(--line);border-radius:14px;padding:0 18px;background:var(--card)}
+.tocm summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:650}
+.tocm ol{margin:0 0 14px;padding-left:20px;font-size:15px;line-height:1.5}
+.tocm li{padding:4px 0}
+.tocm a{text-decoration:none}
+.doc h2{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.02em;line-height:1.15;margin:clamp(44px,5vw,60px) 0 14px;scroll-margin-top:24px}
+.doc h3{font-size:19px;font-weight:700;letter-spacing:-.01em;margin:28px 0 10px}
+.doc p{margin:0 0 14px}
+.doc ul{margin:0 0 16px;padding:0;list-style:none}
+.doc li{position:relative;padding-left:24px;margin-bottom:10px}
+.doc ul li::before{content:"";position:absolute;left:3px;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--o)}
+.doc a{text-decoration-color:var(--o);text-decoration-thickness:2px;text-underline-offset:3px}
+.doc a:hover{color:var(--ot)}
+.doc table{width:100%;border-collapse:collapse;margin:6px 0 20px;font-size:15.5px;line-height:1.5}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
+.doc th{font-size:14px;font-weight:650;color:var(--mute);border-bottom-color:var(--ink)}
+.doc td:first-child{font-weight:550}
+.foot{background:var(--night);color:var(--paper);padding-block:clamp(40px,5vw,64px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));gap:28px}
+.fgrid .logo svg{height:36px}
+.fgrid h4{margin:0 0 8px;font-size:14px;font-weight:600;color:#9F9EA6}
+.fgrid p{color:#E4E3DE;font-size:15px;line-height:1.6}
+.fgrid a{color:#E4E3DE;text-decoration:none}
+.fgrid p a{display:inline-block;padding:3px 0}
+.fgrid p a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.fgrid a[aria-current]{color:var(--o)}
+.base{margin-top:clamp(32px,5vw,56px);padding-top:20px;border-top:1px solid #ffffff1f;font-size:14px;color:#9F9EA6}
+@media (max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}.toc{display:none}.tocm{display:block}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.doc table,.doc tbody,.doc tr,.doc td{display:block}.doc thead{display:none}.doc tr{padding:12px 0;border-bottom:1px solid var(--line)}.doc td{border:0;padding:3px 0}.doc td::before{content:attr(data-h);display:block;font-size:13px;font-weight:650;color:var(--mute)}}
+@media (max-width:520px){.bar{padding:12px 10px 12px 14px}.nav a{padding:0 9px;font-size:14px}.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top" lang="en">
+  <div class="bar">
+    <a class="logo" href="./" aria-label="IE Games, home"><svg viewBox="-2 -2 369 114" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IE Games"><g><g><polygon points="26,0 26,100 36,109 36,9" fill="#FF5F1F"/><polygon points="26,100 0,100 10,109 36,109" fill="#B93A06"/><polygon points="115,0 115,23.5 125,32.5 125,9" fill="#FF5F1F"/><polygon points="115,23.5 67,23.5 77,32.5 125,32.5" fill="#B93A06"/><polygon points="67,23.5 67,38.25 77,47.25 77,32.5" fill="#FF5F1F"/><polygon points="107,38.25 107,61.75 117,70.75 117,47.25" fill="#FF5F1F"/><polygon points="107,61.75 67,61.75 77,70.75 117,70.75" fill="#B93A06"/><polygon points="67,61.75 67,76.5 77,85.5 77,70.75" fill="#FF5F1F"/><polygon points="115,76.5 115,100 125,109 125,85.5" fill="#FF5F1F"/><polygon points="115,100 41,100 51,109 125,109" fill="#B93A06"/><polygon points="0,0 26,0 26,100 0,100" fill="#F4F3EF"/><polygon points="41,0 115,0 115,23.5 67,23.5 67,38.25 107,38.25 107,61.75 67,61.75 67,76.5 115,76.5 115,100 41,100" fill="#F4F3EF"/></g></g><path transform="translate(151.56 67) scale(0.02282 -0.02282)" d="M772 -24C1158 -24 1432 232 1432 602V792H806V558H1131C1128 373 985 248 780 248C526 248 373 438 373 744C373 1051 525 1242 776 1242C954 1242 1077 1143 1110 991H1422C1384 1303 1109 1514 767 1514C365 1514 63 1220 63 744C63 284 350 -24 772 -24Z" fill="#F4F3EF"/><path transform="translate(195.01 67) scale(0.02282 -0.02282)" d="M9 0H341L449 325H1006L1110 0H1451L928 1490H532ZM532 571 583 725C631 877 677 1029 731 1214C784 1029 830 877 876 725L926 571Z" fill="#F4F3EF"/><path transform="translate(238.87 67) scale(0.02282 -0.02282)" d="M111 0H413V708C413 807 408 974 404 1132C455 965 505 800 536 708L791 0H1041L1293 708C1325 803 1377 979 1428 1153C1424 989 1418 812 1418 708V0H1719V1490H1270L1027 796C1000 708 953 551 917 423C881 551 834 708 806 796L560 1490H111Z" fill="#F4F3EF"/><path transform="translate(291.18 67) scale(0.02282 -0.02282)" d="M111 0H1180V264H419V624H1123V881H419V1226H1180V1490H111Z" fill="#F4F3EF"/><path transform="translate(330.11 67) scale(0.02282 -0.02282)" d="M675 -24C1042 -24 1266 153 1266 440C1266 664 1125 795 807 862L664 893C481 933 407 984 407 1076C407 1185 514 1261 666 1261C826 1261 931 1174 942 1033H1230C1221 1333 1008 1514 665 1514C326 1514 99 1332 99 1061C99 848 242 711 537 647L694 613C883 572 961 516 961 420C961 304 848 229 677 229C486 229 371 325 367 489H70C70 165 293 -24 675 -24Z" fill="#F4F3EF"/></svg></a>
+    <nav class="nav" aria-label="Sections"><a href="./#games">Games</a><a href="./#about">About</a><a href="./#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap grid">
+    <aside class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#who">Who we are</a></li><li><a href="#collect">What we collect</a></li><li><a href="#use">How we use it, and why</a></li><li><a href="#ads">Ads and your choices</a></li><li><a href="#share">Who we share it with</a></li><li><a href="#transfers">International transfers</a></li><li><a href="#retention">How long we keep it</a></li><li><a href="#rights">Your rights</a></li><li><a href="#delete">Deleting your data</a></li><li><a href="#children">Children</a></li><li><a href="#security">Security</a></li><li><a href="#changes">Changes to this policy</a></li><li><a href="#contact">Contact</a></li></ol></aside>
+    <article class="doc">
+      <p class="kicker">Legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 12 December 2026</p>
+<p class="lead">This policy explains what personal data IE Games collects when you play our games or visit iegames.co, why we use it, who we share it with and the choices you have.</p>
+
+<div class="short">
+<p class="short-h">In short</p>
+<ul>
+<li>Our games collect device and gameplay data, such as your device model, advertising ID and the levels you play. We use it to run the games, show ads, measure our marketing and fix problems.</li>
+<li>Where the law requires your consent, for example for personalised ads in the EU and UK or for tracking on iPhone, we ask for it first. You can change your mind at any time.</li>
+<li>Payments are handled by Google Play or the App Store. We never see your card details.</li>
+<li>This website uses no cookies, no analytics and no ads.</li>
+<li>You can ask us for a copy of your data, or ask us to delete it, at <a href="mailto:info@iegames.co">info@iegames.co</a>.</li>
+</ul>
+</div>
+<details class="tocm"><summary>Contents</summary><ol><li><a href="#who">Who we are</a></li><li><a href="#collect">What we collect</a></li><li><a href="#use">How we use it, and why</a></li><li><a href="#ads">Ads and your choices</a></li><li><a href="#share">Who we share it with</a></li><li><a href="#transfers">International transfers</a></li><li><a href="#retention">How long we keep it</a></li><li><a href="#rights">Your rights</a></li><li><a href="#delete">Deleting your data</a></li><li><a href="#children">Children</a></li><li><a href="#security">Security</a></li><li><a href="#changes">Changes to this policy</a></li><li><a href="#contact">Contact</a></li></ol></details>
+
+<h2 id="who">Who we are</h2>
+<p>IE Games Yazılım A.Ş. ("IE Games", "we", "us") makes and publishes mobile games. We are the data controller for the personal data described in this policy. It covers every game we publish on Google Play and the App Store (the "Games") and our website, iegames.co.</p>
+<p>Our address is Değirmiçem Mah. 16051 Nolu Sk., Milenyum İş Merkezi No: 19, İç Kapı No: 37, 27090 Şehitkamil, Gaziantep, Türkiye, and you can email us at <a href="mailto:info@iegames.co">info@iegames.co</a>.</p>
+<p>If you live in Türkiye, our <a href="kvkk.html" lang="tr">KVKK Aydınlatma Metni</a> (in Turkish) gives the information required by the Turkish Personal Data Protection Law No. 6698.</p>
+
+<h2 id="collect">What we collect</h2>
+<h3>When you play our Games</h3>
+<ul>
+<li><b>Device and app information:</b> device model, operating system and version, language, time zone, app version, your IP address and the country or region worked out from it.</li>
+<li><b>Identifiers:</b> your device's advertising ID (on iPhone and iPad, only if you allow tracking), IDs specific to our apps, and an install or player ID that the Game creates.</li>
+<li><b>Gameplay:</b> levels started and completed, scores, time played, settings, in-game coins and items, and similar in-game events.</li>
+<li><b>Purchases:</b> what you bought, its price, currency and time, and the store's transaction ID. Google or Apple takes the payment itself, so we never receive your card details.</li>
+<li><b>Ads:</b> which ads were shown, whether you watched a rewarded video or tapped an ad, and similar measurements that ad networks report.</li>
+<li><b>Marketing:</b> which ad or campaign led you to install the Game.</li>
+<li><b>Diagnostics:</b> crash reports and performance data.</li>
+</ul>
+<p>Our Games do not collect your precise (GPS) location, contacts or photos, or anything from your camera or microphone.</p>
+<h3>When you contact us</h3>
+<p>Your email address, your name if you give it, your message and anything you attach, plus any game or device details you share with us.</p>
+<h3>When you visit iegames.co</h3>
+<p>The website uses no cookies, analytics, ads or tracking pixels, and it loads nothing from other companies. It is hosted on GitHub Pages, so GitHub, Inc. receives technical data such as your IP address, your browser and the page you ask for, and it logs IP addresses for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+
+<h2 id="use">How we use it, and why</h2>
+<table>
+<thead><tr><th scope="col">What we do</th><th scope="col">Data we use</th><th scope="col">Legal basis</th></tr></thead>
+<tbody>
+<tr><td data-h="What we do">Run the Games: start and save your game and keep your progress, coins and purchases</td><td data-h="Data we use">Device, identifiers, gameplay, purchases</td><td data-h="Legal basis">Our contract with you (our <a href="terms.html">Terms of Service</a>)</td></tr>
+<tr><td data-h="What we do">Show ads that keep the Games free to play</td><td data-h="Data we use">Device, identifiers, ads</td><td data-h="Legal basis">Our legitimate interest in funding the Games; your consent for personalised ads where the law requires it</td></tr>
+<tr><td data-h="What we do">Measure and improve the Games: balance difficulty, test changes and see which features players use</td><td data-h="Data we use">Device, identifiers, gameplay, purchases, ads</td><td data-h="Legal basis">Our legitimate interest in improving the Games; your consent where the law requires it</td></tr>
+<tr><td data-h="What we do">Measure our marketing: see which campaigns bring players</td><td data-h="Data we use">Identifiers, marketing</td><td data-h="Legal basis">Our legitimate interest in efficient marketing; your consent where the law requires it, such as tracking on iPhone</td></tr>
+<tr><td data-h="What we do">Fix crashes, keep the Games secure and prevent fraud and cheating</td><td data-h="Data we use">Device, identifiers, diagnostics, gameplay</td><td data-h="Legal basis">Our legitimate interest in safe, working Games</td></tr>
+<tr><td data-h="What we do">Answer your messages and requests</td><td data-h="Data we use">Your contact details and message, game details</td><td data-h="Legal basis">Our contract with you; our legitimate interest in helping players</td></tr>
+<tr><td data-h="What we do">Comply with the law and protect our rights</td><td data-h="Data we use">Any of the above, as needed</td><td data-h="Legal basis">Our legal obligations; our legitimate interest in defending claims</td></tr>
+</tbody>
+</table>
+<p>Where we rely on our legitimate interests, you can object, as explained under <a href="#rights">Your rights</a>. Where we rely on your consent, you can withdraw it at any time; this doesn't affect what we did before you withdrew it.</p>
+
+<h2 id="ads">Ads and your choices</h2>
+<p>Our Games are free to play and show ads, including rewarded videos you can choose to watch for an in-game reward. Ads can be personalised, based on your advertising ID and your activity in other apps, or contextual, based only on the Game and general information such as your country.</p>
+<ul>
+<li><b>EU, EEA, UK and Switzerland:</b> we show personalised ads only if you agree to them in the Game's consent message. You can change your choice later in the Game's settings.</li>
+<li><b>iPhone and iPad:</b> we can use your advertising ID only if you allow tracking when the Game asks. You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+<li><b>Android:</b> you can delete or reset your advertising ID in your device's settings, usually under Privacy &gt; Ads or Google &gt; Ads.</li>
+</ul>
+<p>We don't show personalised ads to players we know are children.</p>
+
+<h2 id="share">Who we share it with</h2>
+<p>We don't sell your personal data for money. We share it only with:</p>
+<ul>
+<li><b>Service providers</b> that work for us, such as cloud hosting, analytics, crash reporting and support tools. They may use the data only to provide their service to us.</li>
+<li><b>Ad networks and mediation partners</b>, which receive device, identifier and ad data to show ads, count them and prevent ad fraud. If you have agreed to personalised ads, they may also use it to personalise ads, under their own privacy policies.</li>
+<li><b>Measurement and attribution partners</b>, which tell us which campaigns brought players to a Game.</li>
+<li><b>Apple and Google</b>, which distribute the Games and take payments.</li>
+<li><b>Authorities, courts and others</b> when the law requires it, or to protect the rights, safety and property of players, IE Games or others.</li>
+<li><b>A buyer or successor</b>, if a Game or our company is sold, merged or reorganised. This policy will keep protecting your data.</li>
+</ul>
+<p>For the current list of the partners a Game uses, email <a href="mailto:info@iegames.co">info@iegames.co</a>.</p>
+
+<h2 id="transfers">International transfers</h2>
+<p>Our partners may process data in countries other than yours, including the United States and countries of the European Union. When data leaves Türkiye, the EEA or the UK, we use the safeguards the law requires, such as adequacy decisions, the European Commission's standard contractual clauses and the standard contracts set by Türkiye's Personal Data Protection Board.</p>
+
+<h2 id="retention">How long we keep it</h2>
+<p>We keep personal data only as long as we need it for the purposes above. Game data linked to your device is kept while you play and is deleted or anonymised once we no longer need it. Support emails are kept while we handle your request and for a reasonable time afterwards, in case you contact us again about the same issue. Where the law requires us to keep records, such as accounting records, we keep them for as long as it says.</p>
+
+<h2 id="rights">Your rights</h2>
+<p>Depending on where you live, you may have the right to:</p>
+<ul>
+<li>access your personal data and get a copy of it;</li>
+<li>have it corrected if it's wrong or incomplete;</li>
+<li>have it deleted;</li>
+<li>restrict how we use it, or object to it, including to uses based on our legitimate interests;</li>
+<li>receive it in a portable format;</li>
+<li>withdraw your consent at any time;</li>
+<li>complain to a data protection authority, such as the one where you live or Türkiye's Personal Data Protection Board.</li>
+</ul>
+<p>To use these rights, email <a href="mailto:info@iegames.co">info@iegames.co</a>. Tell us which Game you play, whether on Android or iPhone, and your player ID if the Game shows one in its settings. We may ask for more information to confirm that the request is yours, and we reply within 30 days. Players in Türkiye can also use the methods in our <a href="kvkk.html" lang="tr">KVKK Aydınlatma Metni</a>.</p>
+<h3>US residents</h3>
+<p>Some US state laws give you the right to know about, correct and delete your personal data, and to opt out of targeted advertising and of the "sale" or "sharing" of your data. Giving advertising IDs to ad networks for personalised ads may count as a sale or sharing under those laws. You can opt out by limiting ad tracking on your device, as described under <a href="#ads">Ads and your choices</a>, or by emailing us. We won't treat you differently for using these rights.</p>
+
+<h2 id="delete">Deleting your data</h2>
+<p>To have the data linked to your game deleted, email <a href="mailto:info@iegames.co?subject=Delete%20my%20data">info@iegames.co</a> with the subject "Delete my data". Tell us the Game, whether you play on Android or iPhone, and your player ID if the Game shows one in its settings.</p>
+<p>Within 30 days we delete the data linked to that ID from our systems and ask the partners who hold it to delete it too, unless the law requires us to keep some of it, such as purchase records. Deleting your data may also delete your game progress.</p>
+<p>Uninstalling a Game stops it from collecting new data but doesn't delete data it has already sent. Resetting your advertising ID breaks the link between that data and your device.</p>
+
+<h2 id="children">Children</h2>
+<p>Our Games are made for a general audience and are not directed at children under 13. We don't knowingly collect personal data from children under 13, or under the age of digital consent where they live (up to 16 in some countries), without a parent's consent. If we learn that we have, we delete it. Parents can contact us at <a href="mailto:info@iegames.co">info@iegames.co</a>.</p>
+
+<h2 id="security">Security</h2>
+<p>We protect personal data with technical and organisational measures, such as encryption in transit and access limited to the people who need it. No system is completely secure, but if a breach affects your data, we will tell you and the authorities where the law requires it.</p>
+
+<h2 id="changes">Changes to this policy</h2>
+<p>We may update this policy as our Games and the law change. We'll change the date at the top, and for important changes we'll also tell you in the Games or on this website before they take effect.</p>
+
+<h2 id="contact">Contact</h2>
+<p>IE Games Yazılım A.Ş.<br>Değirmiçem Mah. 16051 Nolu Sk., Milenyum İş Merkezi No: 19, İç Kapı No: 37<br>27090 Şehitkamil, Gaziantep, Türkiye<br><a href="mailto:info@iegames.co">info@iegames.co</a></p>
+
+    </article>
+  </div>
+</main>
+<footer class="foot band" lang="en">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="./" aria-label="IE Games, home"><svg viewBox="-2 -2 369 114" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IE Games"><g><g><polygon points="26,0 26,100 36,109 36,9" fill="#FF5F1F"/><polygon points="26,100 0,100 10,109 36,109" fill="#B93A06"/><polygon points="115,0 115,23.5 125,32.5 125,9" fill="#FF5F1F"/><polygon points="115,23.5 67,23.5 77,32.5 125,32.5" fill="#B93A06"/><polygon points="67,23.5 67,38.25 77,47.25 77,32.5" fill="#FF5F1F"/><polygon points="107,38.25 107,61.75 117,70.75 117,47.25" fill="#FF5F1F"/><polygon points="107,61.75 67,61.75 77,70.75 117,70.75" fill="#B93A06"/><polygon points="67,61.75 67,76.5 77,85.5 77,70.75" fill="#FF5F1F"/><polygon points="115,76.5 115,100 125,109 125,85.5" fill="#FF5F1F"/><polygon points="115,100 41,100 51,109 125,109" fill="#B93A06"/><polygon points="0,0 26,0 26,100 0,100" fill="#F4F3EF"/><polygon points="41,0 115,0 115,23.5 67,23.5 67,38.25 107,38.25 107,61.75 67,61.75 67,76.5 115,76.5 115,100 41,100" fill="#F4F3EF"/></g></g><path transform="translate(151.56 67) scale(0.02282 -0.02282)" d="M772 -24C1158 -24 1432 232 1432 602V792H806V558H1131C1128 373 985 248 780 248C526 248 373 438 373 744C373 1051 525 1242 776 1242C954 1242 1077 1143 1110 991H1422C1384 1303 1109 1514 767 1514C365 1514 63 1220 63 744C63 284 350 -24 772 -24Z" fill="#F4F3EF"/><path transform="translate(195.01 67) scale(0.02282 -0.02282)" d="M9 0H341L449 325H1006L1110 0H1451L928 1490H532ZM532 571 583 725C631 877 677 1029 731 1214C784 1029 830 877 876 725L926 571Z" fill="#F4F3EF"/><path transform="translate(238.87 67) scale(0.02282 -0.02282)" d="M111 0H413V708C413 807 408 974 404 1132C455 965 505 800 536 708L791 0H1041L1293 708C1325 803 1377 979 1428 1153C1424 989 1418 812 1418 708V0H1719V1490H1270L1027 796C1000 708 953 551 917 423C881 551 834 708 806 796L560 1490H111Z" fill="#F4F3EF"/><path transform="translate(291.18 67) scale(0.02282 -0.02282)" d="M111 0H1180V264H419V624H1123V881H419V1226H1180V1490H111Z" fill="#F4F3EF"/><path transform="translate(330.11 67) scale(0.02282 -0.02282)" d="M675 -24C1042 -24 1266 153 1266 440C1266 664 1125 795 807 862L664 893C481 933 407 984 407 1076C407 1185 514 1261 666 1261C826 1261 931 1174 942 1033H1230C1221 1333 1008 1514 665 1514C326 1514 99 1332 99 1061C99 848 242 711 537 647L694 613C883 572 961 516 961 420C961 304 848 229 677 229C486 229 371 325 367 489H70C70 165 293 -24 675 -24Z" fill="#F4F3EF"/></svg></a></div>
+      <div><h4>Company</h4><p>IE Games Yazılım A.Ş.<br>Değirmiçem Mah. 16051 Nolu Sk.<br>Milenyum İş Merkezi No: 19<br>İç Kapı No: 37<br>27090 Şehitkamil, Gaziantep<br>Türkiye</p></div>
+      <div><h4>Contact</h4><p><a href="mailto:info@iegames.co">info@iegames.co</a></p></div>
+      <div><h4>Legal</h4><p><a href="privacy.html" aria-current="page">Privacy Policy</a><br><a href="terms.html">Terms of Service</a><br><a href="kvkk.html" lang="tr">KVKK Aydınlatma Metni</a></p></div>
+    </div>
+    <div class="base">© 2026 IE Games Yazılım A.Ş.</div>
+  </div>
+</footer>
+</body>
+</html>

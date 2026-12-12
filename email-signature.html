@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>E-posta imzası | IE Games</title>
+<style>
+body{margin:0;background:#FFFFFF;color:#202124;font:16px/1.5 Arial,Helvetica,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 24px}
+h1{font-size:22px;margin:0 0 6px}
+.hint{color:#5E5D64;margin:0 0 28px}
+.card{border:1px solid #DDDBD3;border-radius:14px;padding:28px 28px 30px}
+button{margin-top:22px;font:600 16px/1 Arial,Helvetica,sans-serif;color:#fff;background:#111117;border:0;border-radius:999px;padding:14px 22px;cursor:pointer}
+button:hover{background:#2B2B37}
+ol{color:#5E5D64;padding-left:20px;margin:26px 0 0}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>IE Games e-posta imzası</h1>
+<p class="hint">Düğmeye basın, sonra Gmail'deki imza kutusuna yapıştırın.</p>
+<div class="card" id="shown"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif"><tr>
+<td style="padding:0 16px 0 0;vertical-align:middle"><a href="https://iegames.co" style="text-decoration:none"><img src="email-logo.png" width="134" height="56" alt="IE Games" style="display:block;border:0;width:134px;height:56px"></a></td>
+<td style="padding:2px 0 2px 16px;border-left:2px solid #FF5F1F;vertical-align:middle">
+<div style="font-size:15px;line-height:20px;font-weight:bold;color:#111117">Hüseyin Kilic</div>
+<div style="font-size:13px;line-height:19px;color:#5E5D64">Founder &amp; CEO, IE Games</div>
+<div style="font-size:13px;line-height:19px;padding-top:3px"><a href="https://iegames.co" style="color:#B93A06;text-decoration:none">iegames.co</a><span style="color:#B5B4AE">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="mailto:info@iegames.co" style="color:#B93A06;text-decoration:none">info@iegames.co</a></div>
+</td></tr></table></div>
+<button id="copy" type="button">İmzayı kopyala</button>
+<ol>
+<li>Gmail'de sağ üstteki dişli simgesi &gt; Tüm ayarları görün</li>
+<li>Genel sekmesi &gt; İmza &gt; Yeni oluştur</li>
+<li>Kutuya yapıştırın (Cmd+V), sayfanın en altında Değişiklikleri kaydet'e basın</li>
+</ol>
+</main>
+<script>
+const SIG = "<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;font-family:Arial,Helvetica,sans-serif\"><tr>\n<td style=\"padding:0 16px 0 0;vertical-align:middle\"><a href=\"https://iegames.co\" style=\"text-decoration:none\"><img src=\"https://iegames.co/email-logo.png\" width=\"134\" height=\"56\" alt=\"IE Games\" style=\"display:block;border:0;width:134px;height:56px\"><\/a><\/td>\n<td style=\"padding:2px 0 2px 16px;border-left:2px solid #FF5F1F;vertical-align:middle\">\n<div style=\"font-size:15px;line-height:20px;font-weight:bold;color:#111117\">Hüseyin Kilic<\/div>\n<div style=\"font-size:13px;line-height:19px;color:#5E5D64\">Founder &amp; CEO, IE Games<\/div>\n<div style=\"font-size:13px;line-height:19px;padding-top:3px\"><a href=\"https://iegames.co\" style=\"color:#B93A06;text-decoration:none\">iegames.co<\/a><span style=\"color:#B5B4AE\">&nbsp;&nbsp;|&nbsp;&nbsp;<\/span><a href=\"mailto:info@iegames.co\" style=\"color:#B93A06;text-decoration:none\">info@iegames.co<\/a><\/div>\n<\/td><\/tr><\/table>";
+document.getElementById('copy').addEventListener('click', async e => {
+  const b = e.currentTarget;
+  let ok = false;
+  try {
+    if (window.ClipboardItem && navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.write([new ClipboardItem({'text/html': new Blob([SIG], {type: 'text/html'}),
+        'text/plain': new Blob(['Hüseyin Kilic\nFounder & CEO, IE Games\niegames.co | info@iegames.co'], {type: 'text/plain'})})]);
+      ok = true;
+    }
+  } catch (err) {}
+  if (!ok) {
+    const box = document.createElement('div');
+    box.innerHTML = SIG;
+    box.style.cssText = 'position:fixed;left:-10000px;top:0';
+    document.body.appendChild(box);
+    const r = document.createRange(); r.selectNodeContents(box);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    try { ok = document.execCommand('copy'); } catch (err) {}
+    s.removeAllRanges(); box.remove();
+  }
+  b.textContent = ok ? 'Kopyalandı' : 'Kopyalanamadı: imzayı seçip Cmd+C ile kopyalayın';
+});
+</script>
+</body>
+</html>
